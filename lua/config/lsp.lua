@@ -1,0 +1,6 @@
+vim.lsp.enable("lua_ls")
+vim.lsp.enable("clangd")
+vim.lsp.enable("html")
+vim.lsp.enable("cssls")
+vim.lsp.enable("postgres_lsp")
+vim.lsp.enable("tailwindcss")
